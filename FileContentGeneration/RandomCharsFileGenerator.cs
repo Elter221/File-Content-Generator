@@ -22,7 +22,7 @@ namespace FileContentGeneration
                 this.WriteBytesToFile(generatedFileName, generatedFileContent);
             }
         }
-
+         
         private byte[] GenerateFileContent(int contentLength)
         {
             var generatedString = this.RandomString(contentLength);
